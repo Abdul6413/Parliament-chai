@@ -51,10 +51,9 @@ export default function GalleryPage() {
                 className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
               />
             </div>
-            <figcaption className="mt-4 flex items-baseline justify-between">
-              <span className="font-display text-lg">{photo.title}</span>
-              <span className="font-mono text-xs text-ink/45">{photo.note}</span>
-            </figcaption>
+           <figcaption className="mt-4">
+  <span className="font-display text-lg">{photo.title}</span>
+</figcaption>
           </figure>
         ))}
       </div>
