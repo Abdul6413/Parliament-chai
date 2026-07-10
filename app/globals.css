@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F7F1E3;
+  --foreground: #1C1712;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* Parliament Chai palette */
+  --color-ink: #1C1712;
+  --color-ink-soft: #2A231D;
+  --color-clay: #8B4226;
+  --color-clay-deep: #6E3319;
+  --color-gold: #D4A017;
+  --color-gold-soft: #E8C468;
+  --color-olive: #4A5D3A;
+  --color-cream: #F7F1E3;
+  --color-cream-deep: #EDE3CC;
+  --color-brass: #B08D57;
+
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-body: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* hairline rule used throughout as a "ledger" divider */
+.rule {
+  border-top: 1px solid color-mix(in srgb, var(--color-ink) 18%, transparent);
+}
+
+.rule-gold {
+  border-top: 1px solid color-mix(in srgb, var(--color-gold) 55%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
