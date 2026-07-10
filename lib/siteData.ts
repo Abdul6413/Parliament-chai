@@ -141,12 +141,12 @@ export const team: TeamMember[] = [
     image: "/images/team/Noor.jpeg",
   },
   {
-    slug: "adil-khan",
-    name: "Dr. Adil Khan",
+    slug: "ali-khan",
+    name: "Dr. Ali Khan",
     role: "Manager, Uttar Pradesh",
     blurb:
       "Oversees Parliament Chai's operations across Uttar Pradesh, working closely with franchise partners on the ground.",
-    image: "/images/team/adil-khan.jpeg",
+    image: "/images/team/ali-khan.jpeg",
   },
   {
     slug: "anadil-pasha",

@@ -19,14 +19,12 @@ const illustrated: Array<{
 
 const realPhotos = [
   {
-    src: "/images/brand/franchise-stand.jpeg",
-    title: "The Parliament Chai Stand",
-    note: "Our signature outlet setup.",
+    src: "/images/gallery/interior.jpg",
+    title: "Parliament Chai Interior",
   },
   {
-    src: "/images/brand/product-grid.jpeg",
-    title: "From the Order Paper",
-    note: "A look at the house menu.",
+    src: "/images/gallery/stall.jpg",
+    title: "Parliament Chai Tea Stall",
   },
 ];
 
