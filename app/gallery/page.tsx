@@ -2,7 +2,21 @@ import type { Metadata } from "next";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Gallery — Parliament Chai",
+  title: "Gallery | Parliament Chai",
+  description:
+    "Explore the Parliament Chai gallery featuring our premium tea, café interiors, tea stalls, kulhad chai, and customer experience.",
+  alternates: {
+    canonical: "/gallery",
+  },
+  openGraph: {
+    title: "Gallery | Parliament Chai",
+    description:
+      "Explore the Parliament Chai gallery featuring our premium tea and café experience.",
+    url: "https://www.parliamentchai.com/gallery",
+    siteName: "Parliament Chai",
+    locale: "en_IN",
+    type: "website",
+  },
 };
 
 const realPhotos = [

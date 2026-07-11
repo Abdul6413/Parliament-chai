@@ -3,9 +3,30 @@ import Image from "next/image";
 import { products } from "@/lib/siteData";
 
 export const metadata: Metadata = {
-  title: "Order Paper (Menu) — Parliament Chai",
-};
+  title: "Menu | Parliament Chai",
 
+  description:
+    "Explore the Parliament Chai menu featuring kulhad chai, black tea, snacks, vada pav, sandwiches, coffee, and more.",
+
+  alternates: {
+    canonical: "/menu",
+  },
+
+  openGraph: {
+    title: "Menu | Parliament Chai",
+    description:
+      "Browse the Parliament Chai menu with premium tea, coffee, snacks and signature items.",
+    url: "https://www.parliamentchai.com/menu",
+    siteName: "Parliament Chai",
+    locale: "en_IN",
+    type: "website",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
 const extras = [
   {
     no: "13",

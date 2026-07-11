@@ -4,7 +4,29 @@ import Link from "next/link";
 import { franchiseCoverage } from "@/lib/siteData";
 
 export const metadata: Metadata = {
-  title: "About — Parliament Chai",
+  title: "About | Parliament Chai",
+
+  description:
+    "Learn about Parliament Chai, our journey, vision, premium kulhad chai, growing franchise network, and tea culture across India.",
+
+  alternates: {
+    canonical: "/about",
+  },
+
+  openGraph: {
+    title: "About | Parliament Chai",
+    description:
+      "Discover the story of Parliament Chai, our mission, premium tea experience, and expanding franchise network.",
+    url: "https://www.parliamentchai.com/about",
+    siteName: "Parliament Chai",
+    locale: "en_IN",
+    type: "website",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 const story = [
