@@ -1,7 +1,7 @@
 export const brand = {
   name: "Parliament Chai",
   tagline: "Let's have tea — because there's more to talk about.",
-  phones: ["+91 95208 41958", "+91 95570 11398"],
+  phones: ["+91 95208 41958", "+91 95570 11395"],
   whatsapp: "919520841958", // primary WhatsApp number, digits only with country code
   email: "parliamentchai@gmail.com",
   website: "www.parliament-chai.com",
@@ -131,6 +131,14 @@ export type TeamMember = {
 };
 
 export const team: TeamMember[] = [
+  {
+    slug: "suhail",
+    name: "Mr. Suhail Pasha",
+    role: "CEO",
+    blurb:
+      "Our CEO , coordinating franchise onboarding and support across every state we operate in.",
+    image: "/images/team/Suhail.jpeg",
+  },
   {
     slug: "noor",
     name: "Mr. Noor",
