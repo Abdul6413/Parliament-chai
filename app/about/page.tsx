@@ -39,9 +39,9 @@ title: "The House Rule",
 body: 'Every counter runs by the same rule — an "Order Paper" instead of a menu, hand-brewed chai served in clay, and a seat for whoever's got something to say. No shortcuts, no compromise on the recipe.',
 },
 {
-no: "03",
-title: "In Session Nationwide",
-body: From a single counter to $DIL0 outlets across $DIL1+ states, the same house recipe travels with every franchise partner — trained, branded, and ready to open the floor in their own town.,
+  no: "03",
+  title: "In Session Nationwide",
+  body: `From a single counter to ${franchiseCoverage.outlets} outlets across ${franchiseCoverage.states.length}+ states, the same house recipe travels with every franchise partner — trained, branded, and ready to open the floor in their own town.`,
 },
 ];
 
