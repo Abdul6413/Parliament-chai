@@ -89,7 +89,20 @@ export default function Footer() {
 
       <div className="rule opacity-10" />
       <div className="mx-auto max-w-6xl px-4 sm:px-6 py-5 flex flex-col sm:flex-row gap-3 justify-between text-xs font-mono text-cream/50">
-        <p>© {new Date().getFullYear()} {brand.name}. All rights reserved.</p>
+        <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+          <p>© {new Date().getFullYear()} {brand.name}. All rights reserved.</p>
+          <p>
+            Developed by{" "}
+            <a
+              href="https://www.webgene.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gold-soft/80 hover:text-gold transition-colors"
+            >
+              WebGene
+            </a>
+          </p>
+        </div>
         <div className="flex flex-wrap gap-x-5 gap-y-2">
           <Link href="/menu" className="hover:text-gold">Order Paper</Link>
           <Link href="/franchise" className="hover:text-gold">Franchise</Link>
